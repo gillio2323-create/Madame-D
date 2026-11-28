@@ -17,8 +17,9 @@ const CONFIG = {
   prenom: "Diovana",
   signature: "Ton chéri, et ton expert-comptable préféré",
 
-  // Adresse e-mail où tu recevras ses messages
-  emailMessages: "gillio2323@gmail.com",
+  // Formulaire Formspree : ses réponses arrivent sur gillio2323@gmail.com
+  // et dans https://formspree.io/forms/xnpnrywa/submissions
+  formulaire: "https://formspree.io/f/xnpnrywa",
 
   // ---- LE CODE D'OUVERTURE ----
   // Dans "reponses", mets toutes les façons dont elle pourrait l'écrire.
@@ -221,21 +222,6 @@ h2{font-size:clamp(1.9rem,6.5vw,3rem);margin:.7rem 0 1.1rem}
 .promesses li.vue{display:block;animation:entre .7s both}
 .promesses li::before{content:"✦";position:absolute;left:0;top:.55rem;background:var(--arc);-webkit-background-clip:text;background-clip:text;color:transparent}
 
-/* ---------- Ses attentes ---------- */
-$('#formAttentes').addEventListener('submit',async e=>{
-  e.preventDefault();
-  const choix=[...document.querySelectorAll('input[name=att]:checked')].map(i=>i.value);
-  const texte=$('#attTexte').value.trim();
-  if(!choix.length&&!texte){$('#etatAtt').textContent="Coche ou écris au moins une chose…";return}
-  $('#envoyerAtt').disabled=true;$('#etatAtt').textContent="Envoi en cours…";
-  try{
-    const r=await envoyerMail({_subject:"💭 Ce que "+CONFIG.prenom+" attend de toi","Ce qu'elle a coché":choix.join(', ')||'—',"Avec ses mots":texte||'—',Date:new Date().toLocaleString('fr-FR')});
-    const j=await r.json();if(!r.ok||String(j.success)==="false")throw 0;
-    $('#formAttentes').style.display='none';$('#merciAtt').style.display='block';eclat(innerWidth/2,innerHeight/2,90);
-  }catch(_){$('#etatAtt').textContent="Ça n'est pas parti. Vérifie ta connexion et réessaie."}
-  finally{$('#envoyerAtt').disabled=false}
-});
-
 /* ---------- Message ---------- */
 form{width:100%;max-width:520px;margin:0 auto;text-align:left}
 form label.t{display:block;font-size:.66rem;letter-spacing:.25em;text-transform:uppercase;color:var(--lav);margin:.9rem 0 .4rem}
@@ -335,7 +321,8 @@ body.disco .bouquet{height:min(32vh,290px);animation:pulse .9s ease-in-out infin
 /* ---------- Musique ---------- */
 #musique{position:fixed;top:.9rem;right:.9rem;z-index:40;display:flex;align-items:center;gap:.6rem;background:rgba(12,14,40,.75);backdrop-filter:blur(10px);
   border:1px solid rgba(196,181,255,.25);border-radius:999px;padding:.3rem .9rem .3rem .3rem;opacity:0;pointer-events:none;transition:opacity 1s}
-#musique.visible{opacity:1;pointer-events:auto}
+#musique.visible{opacity:0;pointer-events:none}
+#musique{display:none!important}
 #musique button{width:32px;height:32px;border-radius:50%;border:none;background:var(--arc);cursor:pointer;display:flex;align-items:center;justify-content:center}
 #musique svg{width:12px;height:12px;fill:#1a1640}
 #musique .t{font-size:.72rem;line-height:1.2;text-align:left}#musique b{font-family:var(--serif);font-style:italic;font-weight:400;font-size:.92rem}
@@ -668,7 +655,7 @@ function aller(n){
   if(id==='e-fin'){fleurir();setTimeout(feuDArtifice,1800);musiqueDeFin();petales(60);clearInterval(window.pluie);window.pluie=setInterval(()=>{if(etapes[idx].id==='e-fin')petales(4)},1500)}
   if(etapes[n].classList.contains('decl'))petales(10);
   if(etapes[n].dataset.boum)setTimeout(()=>{feuDArtifice()},2200);
-  if(id!=='e-souv')arreterVideo();
+  if(id!=='e-souv')arreterVideo();else document.querySelectorAll('#cadre video').forEach(v=>{v.muted=true;v.play().catch(()=>{})});
 }
 $('#navPrec').onclick=()=>aller(idx-1);
 $('#navSuiv').onclick=()=>aller(idx+1);
@@ -694,7 +681,7 @@ CONFIG.code.forEach((q,i)=>{
   anneau.insertAdjacentHTML('beforeend',`<circle class="seg" cx="50" cy="50" r="42" stroke-dasharray="${seg-gap} ${circ-seg+gap}" stroke-dashoffset="${-i*seg-gap/2}"></circle>`);
 });
 let qi=0,essais=0;const TENTATIVES=CONFIG.code.map(()=>[]);
-function envoyerMail(donnees){return fetch("https://formsubmit.co/ajax/"+CONFIG.emailMessages,{method:"POST",headers:{"Content-Type":"application/json","Accept":"application/json"},body:JSON.stringify(Object.assign({_template:"box",_captcha:"false"},donnees))})}
+function envoyerMail(donnees){return fetch(CONFIG.formulaire,{method:"POST",headers:{"Content-Type":"application/json","Accept":"application/json"},body:JSON.stringify(donnees)})}
 function resumeCode(){const o={};CONFIG.code.forEach((q,i)=>{o['Question '+(i+1)]=q.question;o['Réponses '+(i+1)]=TENTATIVES[i].join('  →  ')||'—'});return o}
 function poserQuestion(){$('#question').textContent=CONFIG.code[qi].question;$('#compteurCode').textContent=`${qi+1} / ${nQ}`;$('#reponse').value='';$('#retourCode').textContent='';essais=0;
   const q=$('#question');q.style.animation='none';q.offsetWidth;q.style.animation='entre .6s both'}
@@ -795,10 +782,10 @@ function montrerSouvenir(){
   if(!S.length){cadre.innerHTML='<p style="padding:2rem;font-style:italic">Nos souvenirs arrivent bientôt…</p>';return}
   const s=S[si],u=encodeURI(s.fichier);
   cadre.innerHTML=s.type==='video'
-    ?`<div class="fond" style="background:#111"></div><span class="badge-video">VIDÉO</span><video src="${u}" playsinline controls preload="metadata"></video>`
+    ?`<div class="fond" style="background:#111"></div><video src="${u}" muted autoplay loop playsinline preload="auto"></video>`
     :`<div class="fond" style="background-image:url('${u}')"></div><img src="${u}" alt="">`;
   const v=cadre.querySelector('video');
-  if(v){v.addEventListener('play',()=>{if(mode==='amb'&&Amb.on){Amb.stop(.4);audio.dataset.reprendre='amb'}else if(!audio.paused){audio.dataset.reprendre='1';audio.pause()}});v.addEventListener('pause',reprendreMusique);v.addEventListener('ended',reprendreMusique)}
+  if(v){v.muted=true;v.volume=0;v.play().catch(()=>{})}
   $('#legende').textContent=s.legende||'';$('#sCompteur').textContent=`${si+1} / ${S.length}`;
   const l=$('#legende');l.style.animation='none';l.offsetWidth;l.style.animation='entre .6s both';
 }
@@ -850,7 +837,7 @@ $('#formAttentes').addEventListener('submit',async e=>{
   $('#envoyerAtt').disabled=true;$('#etatAtt').textContent="Envoi en cours…";
   try{
     const r=await envoyerMail({_subject:"💭 Ce que "+CONFIG.prenom+" attend de toi","Ce qu'elle a coché":choix.join(', ')||'—',"Avec ses mots":texte||'—',Date:new Date().toLocaleString('fr-FR')});
-    const j=await r.json();if(!r.ok||String(j.success)==="false")throw 0;
+    if(!r.ok)throw 0;
     $('#formAttentes').style.display='none';$('#merciAtt').style.display='block';eclat(innerWidth/2,innerHeight/2,90);
   }catch(_){$('#etatAtt').textContent="Ça n'est pas parti. Vérifie ta connexion et réessaie."}
   finally{$('#envoyerAtt').disabled=false}
@@ -860,13 +847,13 @@ $('#formAttentes').addEventListener('submit',async e=>{
 const form=$('#formulaire'),etat=$('#etat'),btn=$('#envoyer');
 form.addEventListener('submit',async e=>{
   e.preventDefault();if(form._honey.value)return;
-  const d={_subject:"💌 Un nouveau mot de "+CONFIG.prenom,_template:"box",_captcha:"false",
+  const d={_subject:"💌 Un nouveau mot de "+CONFIG.prenom,
     Humeur:(form.querySelector('input[name=humeur]:checked')||{}).value||"—",Message:form.message.value.trim(),Envie:form.envie.value.trim()||"—",Date:new Date().toLocaleString('fr-FR')};
   if(!d.Message){etat.textContent="Écris-moi quelques mots d'abord…";form.message.classList.remove('secoue');form.message.offsetWidth;form.message.classList.add('secoue');return}
   btn.disabled=true;etat.textContent="Envoi en cours…";
   try{
     const r=await envoyerMail(Object.assign(d,resumeCode()));
-    const j=await r.json();if(!r.ok||String(j.success)==="false")throw 0;
+    if(!r.ok)throw 0;
     form.style.display='none';$('#merci').classList.add('actif');etat.textContent='';form.reset();
     const b=btn.getBoundingClientRect();eclat(innerWidth/2,innerHeight/2,100);
   }catch(_){etat.textContent="Le message n'est pas parti. Vérifie ta connexion et réessaie."}
