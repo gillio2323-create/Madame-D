@@ -38,23 +38,24 @@ const CONFIG = {
 
   // Photos et vidéos (type: "photo" ou "video")
   souvenirs: [
-    { type: "video", fichier: "video1.mp4",  legende: "Au commencement, il y avait nous deux. Et ça suffisait." },
-    { type: "video", fichier: "video2.mp4",  legende: "Certains regards suffisent à écrire toute une histoire." },
-    { type: "video", fichier: "video3.mp4",  legende: "Ils riaient de tout. Ils ne savaient pas encore qu'ils riraient ensemble toute leur vie." },
-    { type: "photo", fichier: "photo3.jpg",  legende: "Elle ne le savait pas, mais à cet instant, quelqu'un l'aimait plus que tout au monde." },
-    { type: "video", fichier: "video4.mp4",  legende: "Face à l'océan, il comprit que la plus belle vue, c'était elle." },
-    { type: "video", fichier: "video5.mp4",  legende: "Même la nuit s'arrête pour la regarder passer." },
-    { type: "video", fichier: "video6.mp4",  legende: "Dans un monde trop sérieux, elle était sa folie préférée." },
-    { type: "photo", fichier: "photo1.jpg",  legende: "Ce soir-là, en rouge, elle a volé la vedette à la ville entière." },
-    { type: "photo", fichier: "photo2.jpg",  legende: "Il y a des femmes qu'on remarque. Et il y a celle qu'on n'oublie jamais." },
-    { type: "video", fichier: "video7.mp4",  legende: "Chaque fois qu'elle le regardait, il tombait amoureux une nouvelle fois." },
-    { type: "video", fichier: "video8.mp4",  legende: "Pas de maquillage, pas de décor. Juste elle. Et c'était parfait." },
-    { type: "video", fichier: "video9.mp4",  legende: "Les années passent. Lui, il ne se lasse pas d'elle." },
-    { type: "video", fichier: "video10.mp4", legende: "Parmi toutes les fleurs du monde, il n'a toujours vu qu'une seule rose." },
-    { type: "photo", fichier: "photo4.jpg",  legende: "Fin ? Non. Ce n'est que le début de notre film." },
+    { type: "video", fichier: "5.mp4",  legende: "Au commencement, il y avait nous deux. Et ça suffisait." },
+    { type: "video", fichier: "1.mp4",  legende: "Certains regards suffisent à écrire toute une histoire." },
+    { type: "video", fichier: "7.mp4",  legende: "Ils riaient de tout. Ils ne savaient pas encore qu'ils riraient ensemble toute leur vie." },
+    { type: "photo", fichier: "WhatsApp Image 2026-11-28 at 11.48.35 PM (1).jpeg", legende: "Elle ne le savait pas, mais à cet instant, quelqu'un l'aimait plus que tout au monde." },
+    { type: "video", fichier: "8.mp4",  legende: "Face à l'océan, il comprit que la plus belle vue, c'était elle." },
+    { type: "video", fichier: "10.mp4", legende: "Même la nuit s'arrête pour la regarder passer." },
+    { type: "photo", fichier: "WhatsApp Image 2026-11-28 at 11.48.35 PM (3).jpeg", legende: "Ce soir-là, en rouge, elle a volé la vedette à la ville entière." },
+    { type: "photo", fichier: "WhatsApp Image 2026-11-28 at 11.48.35 PM (2).jpeg", legende: "Il y a des femmes qu'on remarque. Et il y a celle qu'on n'oublie jamais." },
+    { type: "video", fichier: "2.mp4",  legende: "Habillée de soleil, elle rendait lumineux même les jours gris." },
+    { type: "video", fichier: "3.mp4",  legende: "Chaque fois qu'elle le regardait, il tombait amoureux une nouvelle fois." },
+    { type: "video", fichier: "11.mp4", legende: "Pas de maquillage, pas de décor. Juste elle. Et c'était parfait." },
+    { type: "video", fichier: "12.mp4", legende: "Sous les néons, elle restait la plus belle scène du film." },
+    { type: "video", fichier: "4.mp4",  legende: "Les années passent. Lui, il ne se lasse pas d'elle." },
+    { type: "video", fichier: "6.mp4",  legende: "Parmi toutes les fleurs du monde, il n'a toujours vu qu'une seule rose." },
+    { type: "photo", fichier: "WhatsApp Image 2026-11-28 at 11.48.35 PM.jpeg", legende: "Fin ? Non. Ce n'est que le début de notre film." },
   ],
 
-  musique: { fichier: "eternel.mp3", titre: "Éternel", artiste: "Hatik" },
+  musique: { fichier: "eternel.mp3.mp3", titre: "Éternel", artiste: "Hatik" },
 
   // Chanson de la fin (au moment du bouquet). Laisse fichier vide "" pour garder la même.
   musiqueFin: { fichier: "", titre: "", artiste: "" },
@@ -65,12 +66,11 @@ const CONFIG = {
 
 // Déclarations (une par écran). Les mots entre <em>…</em> sont en arc-en-ciel. "|" = retour à la ligne.
 const DECLARATIONS = [
-  { image:"constellation", petit:"Depuis le bac…", texte:"Tu es | l'étoile | que je n'ai jamais <em>cessé de suivre</em>." },
-  { image:"recousu",       petit:"Je te dois un mot", texte:"Pardon. | Pour les mots durs, | pour les silences, | pour les jours <em>sans nouvelles</em>." },
-  { image:"deuxcoeurs",    petit:"On s'est perdus une fois", texte:"Et pourtant, | <em>on s'est retrouvés</em>. | Ça, c'est nous." },
+  { image:"constellation", petit:"Depuis qu'on est ensemble…", texte:"Tu es l'étoile | que je n'ai jamais <em>cessé de suivre</em>. | La seule personne | que j'aime <em>vraiment</em>." },
+  { image:"recousu",       petit:"Je te dois un mot", texte:"Pardon. | Pour les <em>mots blessants</em> | que je te dis. | Tu ne les mérites pas." },
+  { image:"deuxcoeurs",    petit:"Nous deux", texte:"On se laisse, | mais on finit toujours | par <em>revenir ensemble</em>. | Ça, c'est nous." },
   { image:"infini",        petit:"Ta patience", texte:"Personne au monde | ne m'aime avec | <em>autant de patience</em> | que toi." },
-  { image:"verres",        petit:"Ce que tu demandes", texte:"Un peu d'attention. | Des sorties à deux. | <em>Tu vas les avoir.</em>" },
-  { image:"rose",          petit:"Je ne le dis pas assez", texte:"Tu es <em>belle</em>. | Vraiment belle. | Chaque jour." },
+  { image:"rose",          petit:"Un aveu", texte:"Je ne te le dis pas assez, | mais tu es <em>trop jolie</em>, | <em>trop belle</em> en fait ❤️" },
   { image:"grandcoeur",    petit:"Alors je l'écris en grand", texte:"<big>Je <em>t'aime</em>,</big> | <big><em>Diovana</em>.</big>" },
 ];
 const MURMURES=["Ma chérie","Tu es belle","Je t'aime","Mon cœur","Pour toujours","Ma préférée","Mon bonheur","Diovana","Toi et moi","Merci d'être là"];
@@ -79,10 +79,9 @@ const RAISONS = [
   "Tu reviens toujours vers moi, même quand je ne le mérite pas.",
   "Tu m'aimes sans rien exiger en retour.",
   "Tu ne demandes pas de grands cadeaux, juste moi. Et ça me touche plus que tout.",
-  "On s'est perdus une fois, et on s'est retrouvés. Ça veut dire quelque chose.",
   "Ta cuisine. Je n'y ai goûté qu'une seule fois, et j'y pense encore.",
   "Tu es belle. Je ne te le dis pas assez, alors je l'écris ici.",
-  "Parce que tu es là depuis le bac, et que je veux que tu sois là pour toujours.",
+  "Parce que tu es là depuis qu'on est ensemble, et que je veux que tu sois là pour toujours.",
 ];
 const PROMESSES = [
   "De t'accorder plus de temps et plus d'attention, sans que tu aies à le demander.",
@@ -222,6 +221,21 @@ h2{font-size:clamp(1.9rem,6.5vw,3rem);margin:.7rem 0 1.1rem}
 .promesses li.vue{display:block;animation:entre .7s both}
 .promesses li::before{content:"✦";position:absolute;left:0;top:.55rem;background:var(--arc);-webkit-background-clip:text;background-clip:text;color:transparent}
 
+/* ---------- Ses attentes ---------- */
+$('#formAttentes').addEventListener('submit',async e=>{
+  e.preventDefault();
+  const choix=[...document.querySelectorAll('input[name=att]:checked')].map(i=>i.value);
+  const texte=$('#attTexte').value.trim();
+  if(!choix.length&&!texte){$('#etatAtt').textContent="Coche ou écris au moins une chose…";return}
+  $('#envoyerAtt').disabled=true;$('#etatAtt').textContent="Envoi en cours…";
+  try{
+    const r=await envoyerMail({_subject:"💭 Ce que "+CONFIG.prenom+" attend de toi","Ce qu'elle a coché":choix.join(', ')||'—',"Avec ses mots":texte||'—',Date:new Date().toLocaleString('fr-FR')});
+    const j=await r.json();if(!r.ok||String(j.success)==="false")throw 0;
+    $('#formAttentes').style.display='none';$('#merciAtt').style.display='block';eclat(innerWidth/2,innerHeight/2,90);
+  }catch(_){$('#etatAtt').textContent="Ça n'est pas parti. Vérifie ta connexion et réessaie."}
+  finally{$('#envoyerAtt').disabled=false}
+});
+
 /* ---------- Message ---------- */
 form{width:100%;max-width:520px;margin:0 auto;text-align:left}
 form label.t{display:block;font-size:.66rem;letter-spacing:.25em;text-transform:uppercase;color:var(--lav);margin:.9rem 0 .4rem}
@@ -283,6 +297,31 @@ textarea:focus,input[type=text]:focus{border-color:#a99bff}
 .deco svg{animation:brise 6s ease-in-out infinite;transform-origin:10% 10%}
 @keyframes brise{50%{transform:rotate(3deg)}}
 .etape .bloc{position:relative;z-index:1}
+
+/* ---------- Discothèque ---------- */
+.actions{display:flex;gap:.6rem;justify-content:center;flex-wrap:wrap;margin-top:.8rem}
+.actions .bouton{margin-top:0;padding:.9rem 1.3rem}
+#boutonDisco{background:var(--arc);color:#1a1640;font-weight:500;animation:lueurBtn 1.6s ease-in-out infinite}
+@keyframes lueurBtn{50%{box-shadow:0 0 24px rgba(255,143,171,.7),0 0 40px rgba(127,208,255,.4)}}
+#piste{position:fixed;inset:0;z-index:1;pointer-events:none;opacity:0;transition:opacity 1.5s;overflow:hidden}
+body.disco #piste{opacity:1}
+.faisceau{position:absolute;left:50%;top:0;width:240vmax;height:240vmax;margin-left:-120vmax;transform-origin:50% 0;mix-blend-mode:screen;
+  background:conic-gradient(from 150deg at 50% 0%,transparent 0deg,rgba(255,80,160,.38) 5deg,transparent 11deg,transparent 22deg,rgba(90,200,255,.32) 27deg,transparent 33deg,transparent 45deg,rgba(255,230,90,.3) 50deg,transparent 56deg,transparent 360deg);
+  animation:balaye 3.2s ease-in-out infinite alternate}
+.faisceau.b{animation-duration:2.4s;animation-direction:alternate-reverse;filter:hue-rotate(140deg)}
+@keyframes balaye{from{transform:rotate(-28deg)}to{transform:rotate(28deg)}}
+.flash{position:absolute;inset:0;background:radial-gradient(circle at 50% 35%,rgba(255,60,160,.28),transparent 65%);mix-blend-mode:screen;animation:flash 1.8s steps(1) infinite}
+@keyframes flash{0%{filter:hue-rotate(0)}25%{filter:hue-rotate(90deg)}50%{filter:hue-rotate(180deg)}75%{filter:hue-rotate(270deg)}}
+.boule{position:fixed;left:50%;top:-160px;z-index:3;width:66px;margin-left:-33px;transition:top 1.8s cubic-bezier(.3,1.4,.5,1);pointer-events:none}
+body.disco .boule{top:-12px}
+.boule .fil{width:2px;height:34px;background:linear-gradient(#888,#ddd);margin:0 auto}
+.boule .globe{width:66px;height:66px;border-radius:50%;box-shadow:0 0 30px rgba(255,255,255,.55),0 0 70px rgba(255,120,200,.5);
+  background:radial-gradient(circle at 32% 28%,rgba(255,255,255,.95),rgba(255,255,255,0) 30%),linear-gradient(rgba(0,0,0,.28) 1px,transparent 1px),linear-gradient(90deg,rgba(0,0,0,.28) 1px,transparent 1px),linear-gradient(135deg,#f4f4ff,#8e93ad 55%,#e6e8ff);
+  background-size:auto,8px 8px,8px 8px,auto;animation:globe 1.6s linear infinite}
+@keyframes globe{to{background-position:0 0,0 0,-32px 0,0 0}}
+body.disco #e-fin{padding-top:6.4rem}
+body.disco .bouquet{height:min(32vh,290px);animation:pulse .9s ease-in-out infinite}
+@keyframes pulse{50%{transform:scale(1.05)}}
 
 /* ---------- Navigation ---------- */
 #nav{position:fixed;left:0;right:0;bottom:1rem;z-index:40;display:flex;align-items:center;justify-content:center;gap:1rem;transition:opacity .6s}
@@ -379,6 +418,34 @@ textarea:focus,input[type=text]:focus{border-color:#a99bff}
   </div>
 </section>
 
+<!-- ATTENTES -->
+<section class="etape" id="e-attentes">
+  <div class="bloc">
+    <div class="surtitre entre">À toi de me dire</div>
+    <h2 class="entre" style="margin-bottom:.4rem">Qu'est-ce que tu <span class="arc">attends</span> de moi ?</h2>
+    <p class="grand entre" style="font-size:1.05rem">Ce que tu désires vraiment de moi. Je lirai tout, promis.</p>
+    <form id="formAttentes" class="entre no-swipe">
+      <label class="t">Coche tout ce que tu veux</label>
+      <div class="humeurs">
+        <input type="checkbox" name="att" id="a1" value="Plus d'attention"><label for="a1">Plus d'attention</label>
+        <input type="checkbox" name="att" id="a2" value="Plus de sorties à deux"><label for="a2">Plus de sorties à deux</label>
+        <input type="checkbox" name="att" id="a3" value="Des messages chaque jour"><label for="a3">Des messages chaque jour</label>
+        <input type="checkbox" name="att" id="a4" value="Plus de câlins"><label for="a4">Plus de câlins</label>
+        <input type="checkbox" name="att" id="a5" value="Des surprises"><label for="a5">Des surprises</label>
+        <input type="checkbox" name="att" id="a6" value="Plus de douceur dans mes mots"><label for="a6">Plus de douceur</label>
+      </div>
+      <label class="t" for="attTexte">Dis-moi tout, avec tes mots</label>
+      <textarea id="attTexte" placeholder="Ce que j'attends de toi, c'est…"></textarea>
+      <div style="text-align:center"><button class="bouton" type="submit" id="envoyerAtt" style="margin-top:1rem">Envoyer</button></div>
+      <p class="etat" id="etatAtt"></p>
+    </form>
+    <div id="merciAtt" style="display:none">
+      <div class="filet"></div>
+      <p class="grand">C'est noté, mon amour.<br>Je m'y engage.</p>
+    </div>
+  </div>
+</section>
+
 <!-- PROMESSES -->
 <section class="etape" id="e-prom">
   <div class="bloc">
@@ -423,16 +490,21 @@ textarea:focus,input[type=text]:focus{border-color:#a99bff}
 <!-- FIN -->
 <section class="etape" id="e-fin">
   <div class="bloc">
-    <div class="surtitre entre">Un petit mot pour toi</div>
+    <div class="surtitre entre" id="titreFin">Un petit mot pour toi</div>
     <div class="bouquet" id="bouquet"></div>
     <div class="mot entre">
       <p id="petitMot"></p>
       <p class="sign">— <span class="js-signature"></span></p>
     </div>
-    <button class="bouton entre" id="revoir" style="margin-top:.9rem">Tout revoir</button>
+    <div class="actions entre">
+      <button class="bouton" id="boutonDisco">🪩 Lance notre chanson</button>
+      <button class="bouton" id="revoir">↺ Revoir</button>
+    </div>
   </div>
 </section>
 
+<div id="piste"><div class="faisceau"></div><div class="faisceau b"></div><div class="flash"></div></div>
+<div class="boule"><div class="fil"></div><div class="globe"></div></div>
 <div id="visionneuse"><button class="fermer" id="vFermer" aria-label="Fermer">×</button><div id="vMedia"></div></div>
 
 <div id="nav" class="cache">
@@ -572,7 +644,7 @@ DECLARATIONS.forEach((d,i)=>{
   pagesDecl.parentNode.insertBefore(sec,pagesDecl);
 });
 pagesDecl.remove();
-decorer('#e-env');decorer('#e-accueil');decorer('#e-souv',true);decorer('#e-prom');decorer('#e-msg',true);decorer('#e-fin');
+decorer('#e-env');decorer('#e-accueil');decorer('#e-souv',true);decorer('#e-prom');decorer('#e-attentes',true);decorer('#e-msg',true);decorer('#e-fin');
 document.querySelectorAll('.etape.decl').forEach((e,i)=>{if(i%2===1)decorer('#'+(e.id='decl'+i))});
 
 /* ---------- Navigation par étapes ---------- */
@@ -621,7 +693,9 @@ const anneau=$('#anneau'),nQ=CONFIG.code.length,circ=2*Math.PI*42,gap=6,seg=circ
 CONFIG.code.forEach((q,i)=>{
   anneau.insertAdjacentHTML('beforeend',`<circle class="seg" cx="50" cy="50" r="42" stroke-dasharray="${seg-gap} ${circ-seg+gap}" stroke-dashoffset="${-i*seg-gap/2}"></circle>`);
 });
-let qi=0,essais=0;
+let qi=0,essais=0;const TENTATIVES=CONFIG.code.map(()=>[]);
+function envoyerMail(donnees){return fetch("https://formsubmit.co/ajax/"+CONFIG.emailMessages,{method:"POST",headers:{"Content-Type":"application/json","Accept":"application/json"},body:JSON.stringify(Object.assign({_template:"box",_captcha:"false"},donnees))})}
+function resumeCode(){const o={};CONFIG.code.forEach((q,i)=>{o['Question '+(i+1)]=q.question;o['Réponses '+(i+1)]=TENTATIVES[i].join('  →  ')||'—'});return o}
 function poserQuestion(){$('#question').textContent=CONFIG.code[qi].question;$('#compteurCode').textContent=`${qi+1} / ${nQ}`;$('#reponse').value='';$('#retourCode').textContent='';essais=0;
   const q=$('#question');q.style.animation='none';q.offsetWidth;q.style.animation='entre .6s both'}
 function bonneReponse(q,val){
@@ -633,6 +707,7 @@ $('#formCode').addEventListener('submit',e=>{
   e.preventDefault();
   const q=CONFIG.code[qi],champ=$('#reponse');
   const r=champ.getBoundingClientRect();
+  if(champ.value.trim())TENTATIVES[qi].push(champ.value.trim());
   if(bonneReponse(q,champ.value)){
     const c=anneau.children[qi];c.style.stroke=COULEURS[qi%COULEURS.length];c.style.color=COULEURS[qi%COULEURS.length];c.classList.add('ok');
     eclat(r.left+r.width/2,r.top,40);
@@ -644,6 +719,7 @@ $('#formCode').addEventListener('submit',e=>{
       const cr=$('#cadenas').getBoundingClientRect();
       setTimeout(()=>eclat(cr.left+cr.width/2,cr.top+cr.height/2,90),700);
       setTimeout(()=>aller(1),2300);
+      envoyerMail(Object.assign({_subject:"🔓 "+CONFIG.prenom+" vient d'ouvrir ton site",Date:new Date().toLocaleString('fr-FR')},resumeCode())).catch(()=>{});
     }
   }else{
     essais++;champ.classList.remove('secoue');champ.offsetWidth;champ.classList.add('secoue');
@@ -656,26 +732,58 @@ poserQuestion();
 
 /* ---------- Musique ---------- */
 const audio=$('#audio'),icone=$('#icone');
-audio.src=CONFIG.musique.fichier;$('#mTitre').textContent=CONFIG.musique.titre;$('#mArtiste').textContent=CONFIG.musique.artiste;
+let mode='amb';
+/* Ambiance romantique douce, jouée par le navigateur (piano doux + nappes) */
+const Amb={ctx:null,on:false,timer:null,bar:0,
+  CH:[[48,52,55,59],[45,52,55,60],[41,48,52,57],[43,50,55,59]],
+  init(){const C=window.AudioContext||window.webkitAudioContext;if(!C)return false;const c=this.ctx=new C();
+    this.master=c.createGain();this.master.gain.value=0;this.master.connect(c.destination);
+    const len=c.sampleRate*3.5,buf=c.createBuffer(2,len,c.sampleRate);
+    for(let ch=0;ch<2;ch++){const d=buf.getChannelData(ch);for(let i=0;i<len;i++)d[i]=(Math.random()*2-1)*Math.pow(1-i/len,2.6)}
+    const rev=c.createConvolver();rev.buffer=buf;const wet=c.createGain();wet.gain.value=.6;rev.connect(wet);wet.connect(this.master);
+    const dry=c.createGain();dry.gain.value=.55;dry.connect(this.master);
+    this.lp=c.createBiquadFilter();this.lp.type='lowpass';this.lp.frequency.value=1700;this.lp.connect(dry);this.lp.connect(rev);return true},
+  f(m){return 440*Math.pow(2,(m-69)/12)},
+  osc(m,type,det){const o=this.ctx.createOscillator();o.type=type;o.frequency.value=this.f(m);o.detune.value=det||0;return o},
+  pad(t,ch){ch.forEach(m=>[-7,7].forEach((d,k)=>{const o=this.osc(m,k?'triangle':'sine',d),g=this.ctx.createGain();
+      g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(.035,t+1.6);g.gain.setValueAtTime(.035,t+3);g.gain.linearRampToValueAtTime(0,t+4.7);
+      o.connect(g);g.connect(this.lp);o.start(t);o.stop(t+4.8)}));
+    const o=this.osc(ch[0]-12,'sine'),g=this.ctx.createGain();g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(.07,t+.8);g.gain.linearRampToValueAtTime(0,t+4.6);o.connect(g);g.connect(this.lp);o.start(t);o.stop(t+4.7)},
+  arp(t,ch){const n=ch.map(m=>m+24);for(let k=0;k<8;k++){if(Math.random()<.32)continue;const tt=t+k*.5,o=this.osc(n[(k+Math.floor(Math.random()*2))%n.length],'sine'),g=this.ctx.createGain();
+      g.gain.setValueAtTime(0,tt);g.gain.linearRampToValueAtTime(.045,tt+.015);g.gain.exponentialRampToValueAtTime(.0001,tt+1.6);o.connect(g);g.connect(this.lp);o.start(tt);o.stop(tt+1.7)}},
+  boucle(){const t=this.ctx.currentTime+.08,ch=this.CH[this.bar%4];this.pad(t,ch);this.arp(t,ch);this.bar++},
+  start(){if(!this.ctx&&!this.init())return;this.ctx.resume();if(this.on)return;this.on=true;this.boucle();this.timer=setInterval(()=>this.boucle(),4000);
+    const t=this.ctx.currentTime;this.master.gain.cancelScheduledValues(t);this.master.gain.setValueAtTime(this.master.gain.value,t);this.master.gain.linearRampToValueAtTime(.9,t+3);majIcone()},
+  stop(f=1.2){if(!this.on)return;this.on=false;clearInterval(this.timer);const t=this.ctx.currentTime;this.master.gain.cancelScheduledValues(t);this.master.gain.setValueAtTime(this.master.gain.value,t);this.master.gain.linearRampToValueAtTime(0,t+f);majIcone()},
+  toggle(){this.on?this.stop(.6):this.start()}};
 const PLAY='<path d="M6 4l14 8-14 8z"/>',PAUSE='<path d="M6 4h4v16H6zM14 4h4v16h-4z"/>';
-function majIcone(){icone.innerHTML=audio.paused?PLAY:PAUSE;$('#musique').classList.toggle('joue',!audio.paused)}
+function enLecture(){return mode==='amb'?Amb.on:!audio.paused}
+function majIcone(){const j=enLecture();icone.innerHTML=j?PAUSE:PLAY;$('#musique').classList.toggle('joue',j);
+  if(mode==='disco')$('#boutonDisco').textContent=audio.paused?'▶ Reprendre la chanson':'⏸ Pause'}
 audio.addEventListener('play',majIcone);audio.addEventListener('pause',majIcone);
-$('#lecture').onclick=()=>audio.paused?audio.play():audio.pause();
+$('#mTitre').textContent='Ambiance';$('#mArtiste').textContent='romantique ♡';
+$('#lecture').onclick=()=>{if(mode==='amb')Amb.toggle();else audio.paused?audio.play():audio.pause()};
 $('#petitMot').textContent=CONFIG.petitMot;
-let finJouee=false;
-function musiqueDeFin(){
-  const f=CONFIG.musiqueFin;if(!f||!f.fichier||finJouee)return;finJouee=true;
-  let v=audio.volume;const t=setInterval(()=>{v-=.06;audio.volume=Math.max(v,0);if(v<=0){clearInterval(t);
-    audio.src=f.fichier;$('#mTitre').textContent=f.titre;$('#mArtiste').textContent=f.artiste;
-    audio.play().then(()=>{let w=0;const u=setInterval(()=>{w+=.05;audio.volume=Math.min(w,.85);if(w>=.85)clearInterval(u)},120)}).catch(()=>{})}},90);
-}
+function musiqueDeFin(){}
+/* Discothèque finale : lance la chanson de Hatik */
+let SP=[];
+$('#boutonDisco').onclick=()=>{
+  if(mode==='disco'){audio.paused?audio.play():audio.pause();return}
+  mode='disco';Amb.stop(1.5);
+  audio.src=encodeURI(CONFIG.musique.fichier);audio.volume=0;
+  audio.play().then(()=>{let v=0;const t=setInterval(()=>{v+=.05;audio.volume=Math.min(v,.9);if(v>=.9)clearInterval(t)},100)}).catch(()=>{});
+  $('#mTitre').textContent=CONFIG.musique.titre;$('#mArtiste').textContent=CONFIG.musique.artiste;
+  document.body.classList.add('disco');$('#titreFin').innerHTML='Tu m’accordes cette danse ? 💃🕺';
+  SP=Array.from({length:46},()=>({x:Math.random()*innerWidth,y:Math.random()*innerHeight,vx:(Math.random()<.5?-1:1)*(.6+Math.random()*1.6),r:2+Math.random()*4,h:Math.random()*360}));
+  feuDArtifice();petales(50);majIcone();
+};
 
 /* ---------- Enveloppe ---------- */
 $('#enveloppe').onclick=function(){
   if(this.classList.contains('ouverte'))return;
   this.classList.add('ouverte');
   const r=this.getBoundingClientRect();eclat(r.left+r.width/2,r.top+r.height/2,70);
-  audio.volume=0;audio.play().then(()=>{let v=0;const t=setInterval(()=>{v+=.05;audio.volume=Math.min(v,.85);if(v>=.85)clearInterval(t)},120)}).catch(()=>{});
+  Amb.start();
   $('#musique').classList.add('visible');petales(40);
   setTimeout(()=>aller(2),1300);
 };
@@ -685,22 +793,22 @@ const S=CONFIG.souvenirs;let si=0;
 function montrerSouvenir(){
   const cadre=$('#cadre');
   if(!S.length){cadre.innerHTML='<p style="padding:2rem;font-style:italic">Nos souvenirs arrivent bientôt…</p>';return}
-  const s=S[si];
+  const s=S[si],u=encodeURI(s.fichier);
   cadre.innerHTML=s.type==='video'
-    ?`<div class="fond" style="background:#111"></div><span class="badge-video">VIDÉO</span><video src="${s.fichier}" playsinline controls preload="metadata"></video>`
-    :`<div class="fond" style="background-image:url('${s.fichier}')"></div><img src="${s.fichier}" alt="">`;
+    ?`<div class="fond" style="background:#111"></div><span class="badge-video">VIDÉO</span><video src="${u}" playsinline controls preload="metadata"></video>`
+    :`<div class="fond" style="background-image:url('${u}')"></div><img src="${u}" alt="">`;
   const v=cadre.querySelector('video');
-  if(v){v.addEventListener('play',()=>{if(!audio.paused){audio.dataset.reprendre='1';audio.pause()}});v.addEventListener('pause',reprendreMusique);v.addEventListener('ended',reprendreMusique)}
+  if(v){v.addEventListener('play',()=>{if(mode==='amb'&&Amb.on){Amb.stop(.4);audio.dataset.reprendre='amb'}else if(!audio.paused){audio.dataset.reprendre='1';audio.pause()}});v.addEventListener('pause',reprendreMusique);v.addEventListener('ended',reprendreMusique)}
   $('#legende').textContent=s.legende||'';$('#sCompteur').textContent=`${si+1} / ${S.length}`;
   const l=$('#legende');l.style.animation='none';l.offsetWidth;l.style.animation='entre .6s both';
 }
-function reprendreMusique(){if(audio.dataset.reprendre){delete audio.dataset.reprendre;audio.play().catch(()=>{})}}
+function reprendreMusique(){const r=audio.dataset.reprendre;if(!r)return;delete audio.dataset.reprendre;if(r==='amb')Amb.start();else audio.play().catch(()=>{})}
 function arreterVideo(){document.querySelectorAll('#cadre video').forEach(v=>v.pause())}
 $('#sPrec').onclick=()=>{arreterVideo();si=(si-1+S.length)%S.length;montrerSouvenir()};
 $('#sSuiv').onclick=()=>{arreterVideo();si=(si+1)%S.length;montrerSouvenir()};
 $('#cadre').addEventListener('click',e=>{
   const s=S[si];if(!s||s.type==='video')return;
-  $('#vMedia').innerHTML=`<img src="${s.fichier}" alt="">`;$('#visionneuse').classList.add('actif');
+  $('#vMedia').innerHTML=`<img src="${encodeURI(s.fichier)}" alt="">`;$('#visionneuse').classList.add('actif');
 });
 let cx0=0;$('#cadre').addEventListener('touchstart',e=>cx0=e.touches[0].clientX,{passive:true});
 $('#cadre').addEventListener('touchend',e=>{const d=e.changedTouches[0].clientX-cx0;if(Math.abs(d)>50)(d<0?$('#sSuiv'):$('#sPrec')).click()});
@@ -733,6 +841,21 @@ function initPromesses(){if(pi===0)setTimeout(()=>montrerPromesse(),700)}
 function montrerPromesse(){if(pi<PROMESSES.length){ulP.children[pi].classList.add('vue');pi++;if(pi===PROMESSES.length)$('#pAstuce').textContent='Glisse ou touche → pour continuer'}}
 $('#e-prom').addEventListener('click',e=>{if(!e.target.closest('#nav'))montrerPromesse()});
 
+/* ---------- Ses attentes ---------- */
+$('#formAttentes').addEventListener('submit',async e=>{
+  e.preventDefault();
+  const choix=[...document.querySelectorAll('input[name=att]:checked')].map(i=>i.value);
+  const texte=$('#attTexte').value.trim();
+  if(!choix.length&&!texte){$('#etatAtt').textContent="Coche ou écris au moins une chose…";return}
+  $('#envoyerAtt').disabled=true;$('#etatAtt').textContent="Envoi en cours…";
+  try{
+    const r=await envoyerMail({_subject:"💭 Ce que "+CONFIG.prenom+" attend de toi","Ce qu'elle a coché":choix.join(', ')||'—',"Avec ses mots":texte||'—',Date:new Date().toLocaleString('fr-FR')});
+    const j=await r.json();if(!r.ok||String(j.success)==="false")throw 0;
+    $('#formAttentes').style.display='none';$('#merciAtt').style.display='block';eclat(innerWidth/2,innerHeight/2,90);
+  }catch(_){$('#etatAtt').textContent="Ça n'est pas parti. Vérifie ta connexion et réessaie."}
+  finally{$('#envoyerAtt').disabled=false}
+});
+
 /* ---------- Message ---------- */
 const form=$('#formulaire'),etat=$('#etat'),btn=$('#envoyer');
 form.addEventListener('submit',async e=>{
@@ -742,7 +865,7 @@ form.addEventListener('submit',async e=>{
   if(!d.Message){etat.textContent="Écris-moi quelques mots d'abord…";form.message.classList.remove('secoue');form.message.offsetWidth;form.message.classList.add('secoue');return}
   btn.disabled=true;etat.textContent="Envoi en cours…";
   try{
-    const r=await fetch("https://formsubmit.co/ajax/"+CONFIG.emailMessages,{method:"POST",headers:{"Content-Type":"application/json","Accept":"application/json"},body:JSON.stringify(d)});
+    const r=await envoyerMail(Object.assign(d,resumeCode()));
     const j=await r.json();if(!r.ok||String(j.success)==="false")throw 0;
     form.style.display='none';$('#merci').classList.add('actif');etat.textContent='';form.reset();
     const b=btn.getBoundingClientRect();eclat(innerWidth/2,innerHeight/2,100);
@@ -793,6 +916,8 @@ function anime(){
   P=P.filter(p=>{p.x+=p.vx;p.y+=p.vy;p.vy+=.12;p.vx*=.98;p.v-=.018;p.rot+=p.vr;
     const col=`hsla(${p.h},100%,78%,${Math.max(p.v,0)})`;
     p.t==='c'?coeur(fc,p.x,p.y,p.s*2.2,col,p.rot*.3):etoile(fc,p.x,p.y,p.s*.45,col,p.rot);return p.v>0});
+  if(SP.length&&document.body.classList.contains('disco')){const T=performance.now()/20;SP.forEach(p=>{p.x+=p.vx;if(p.x<-10)p.x=innerWidth+10;if(p.x>innerWidth+10)p.x=-10;
+    fc.beginPath();fc.arc(p.x,p.y,p.r,0,7);fc.fillStyle=`hsla(${(p.h+T)%360},100%,72%,.6)`;fc.fill()})}
   PT=PT.filter(p=>{p.y+=p.vy;p.a+=.03;p.x+=Math.sin(p.a)*1.1;p.rot+=.03;
     fc.save();fc.translate(p.x,p.y);fc.rotate(p.rot);fc.fillStyle=p.l;fc.globalAlpha=.85;fc.beginPath();
     fc.ellipse(0,0,p.s,p.s*.6*Math.abs(Math.cos(p.a)),0,0,7);fc.fill();fc.restore();return p.y<innerHeight+30});
