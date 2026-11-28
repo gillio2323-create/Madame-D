@@ -38,11 +38,20 @@ const CONFIG = {
 
   // Photos et vidéos (type: "photo" ou "video")
   souvenirs: [
-    { type: "photo", fichier: "830933551_1101297389430797_6253389353281011413_n.jpg", legende: "Je ne te le dis pas assez : tu es belle." },
-    { type: "photo", fichier: "833763230_1088823747463266_7239842927535042866_n.jpg", legende: "Toi, telle que je t'aime." },
-    { type: "photo", fichier: "837567623_1644599430630595_9069838037778625888_n.jpg", legende: "Un moment simple. C'est tout ce que tu demandes." },
-    { type: "photo", fichier: "838789529_2259194025015589_7343456890891585105_n.jpg", legende: "Ma chérie." },
-    // { type: "video", fichier: "medias/notre-video.mp4", legende: "Ce rire que je pourrais écouter toute ma vie." },
+    { type: "video", fichier: "video1.mp4",  legende: "Au commencement, il y avait nous deux. Et ça suffisait." },
+    { type: "video", fichier: "video2.mp4",  legende: "Certains regards suffisent à écrire toute une histoire." },
+    { type: "video", fichier: "video3.mp4",  legende: "Ils riaient de tout. Ils ne savaient pas encore qu'ils riraient ensemble toute leur vie." },
+    { type: "photo", fichier: "photo3.jpg",  legende: "Elle ne le savait pas, mais à cet instant, quelqu'un l'aimait plus que tout au monde." },
+    { type: "video", fichier: "video4.mp4",  legende: "Face à l'océan, il comprit que la plus belle vue, c'était elle." },
+    { type: "video", fichier: "video5.mp4",  legende: "Même la nuit s'arrête pour la regarder passer." },
+    { type: "video", fichier: "video6.mp4",  legende: "Dans un monde trop sérieux, elle était sa folie préférée." },
+    { type: "photo", fichier: "photo1.jpg",  legende: "Ce soir-là, en rouge, elle a volé la vedette à la ville entière." },
+    { type: "photo", fichier: "photo2.jpg",  legende: "Il y a des femmes qu'on remarque. Et il y a celle qu'on n'oublie jamais." },
+    { type: "video", fichier: "video7.mp4",  legende: "Chaque fois qu'elle le regardait, il tombait amoureux une nouvelle fois." },
+    { type: "video", fichier: "video8.mp4",  legende: "Pas de maquillage, pas de décor. Juste elle. Et c'était parfait." },
+    { type: "video", fichier: "video9.mp4",  legende: "Les années passent. Lui, il ne se lasse pas d'elle." },
+    { type: "video", fichier: "video10.mp4", legende: "Parmi toutes les fleurs du monde, il n'a toujours vu qu'une seule rose." },
+    { type: "photo", fichier: "photo4.jpg",  legende: "Fin ? Non. Ce n'est que le début de notre film." },
   ],
 
   musique: { fichier: "eternel.mp3", titre: "Éternel", artiste: "Hatik" },
@@ -182,7 +191,8 @@ h2{font-size:clamp(1.9rem,6.5vw,3rem);margin:.7rem 0 1.1rem}
 .cadre .fond{position:absolute;inset:-20px;background-size:cover;background-position:center;filter:blur(18px) brightness(.55)}
 .cadre img,.cadre video{position:relative;width:100%;height:100%;object-fit:contain;display:block;animation:apparait .7s}
 @keyframes apparait{from{opacity:0;transform:scale(1.04)}}
-.legende{font-family:var(--serif);font-style:italic;font-size:1.2rem;margin-top:1rem;min-height:1.6em}
+.legende{font-family:var(--serif);font-style:italic;font-size:clamp(1.05rem,3.6vw,1.25rem);line-height:1.35;margin:.9rem auto 0;max-width:460px;min-height:2.7em;color:#fff;text-shadow:0 2px 10px rgba(0,0,0,.8)}
+.legende::before{content:'🎬 ';font-style:normal;font-size:.85em}
 .fleches{display:flex;justify-content:center;gap:1rem;margin-top:.6rem;align-items:center}
 .rond{width:44px;height:44px;border-radius:50%;border:1px solid rgba(196,181,255,.4);background:rgba(255,255,255,.04);color:#fff;font-size:1.3rem;cursor:pointer;display:flex;align-items:center;justify-content:center}
 .badge-video{position:absolute;z-index:2;top:12px;right:12px;padding:.3rem .7rem;border-radius:999px;background:rgba(10,12,34,.6);font-size:.7rem;letter-spacing:.2em}
